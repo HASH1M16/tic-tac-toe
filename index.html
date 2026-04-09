@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avansert Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Tic Tac Toe</h1>
+
+    <div id="player-names">
+        <input type="text" id="playerX" placeholder="Spiller X navn">
+        <input type="text" id="playerO" placeholder="Spiller O navn">
+        <button id="start-game">Start Spill</button>
+    </div>
+
+    <h2 id="turn">Tur: </h2>
+    
+    <div id="board">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+    </div>
+
+    <h3 id="message"></h3>
+
+    <div id="scoreboard">
+        <p><span id="nameX">X</span>: <span id="scoreX">0</span></p>
+        <p><span id="nameO">O</span>: <span id="scoreO">0</span></p>
+        <p>Tid: <span id="timer">0</span>s</p>
+    </div>
+
+    <button id="reset">Start på nytt</button>
+
+    <audio id="win-sound" src="win.mp3"></audio>
+    <audio id="click-sound" src="click.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
